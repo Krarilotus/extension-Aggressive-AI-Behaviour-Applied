@@ -13,8 +13,3 @@ tags:
 family:
 - name: aggressive-ai-behaviour
   root: true
-capabilities:
-  files: false
-  code: false
-  configuration: true
-  options: false
