@@ -1,11 +1,11 @@
 name: Aggressive-AI-Behaviour-Applied
-display-name: "Apply Aggressive AI Behaviour"
+display-name: Apply Aggressive AI Behaviour
 author: Krarilotus
 version: 1.4.1
 dependencies:
   Aggressive-AI-Behaviour: ^1.4.0
   framework: ^3.0.0
-  frontend: ^1.0.0
+  frontend: '>=1.0.17 <2.0.0'
 tags:
 - ai
 - aic
